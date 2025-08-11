@@ -1,0 +1,1 @@
+export const UNIT_WEIGHT_OF_WATER = 9.81; // kN/m^3

@@ -1,0 +1,5 @@
+{
+  "name": "Geotechnical Bearing Capacity Calculator",
+  "description": "A web application to calculate the bearing capacity of shallow foundations using Terzaghi's theory. Users can input soil and foundation parameters to determine the ultimate and allowable bearing capacities for strip, square, and circular footings.",
+  "requestFramePermissions": []
+}
